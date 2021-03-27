@@ -25,7 +25,7 @@ This page displays lists of products available, a navbar with login, signup, and
 
      * GET   /
  
-## /home/users/:id
+## /users/:id
 
 Home Page
 
@@ -33,7 +33,7 @@ This page is where a user lands after logging in or signing up which consists of
 
      * GET   /users/:id
 
-## /product/:id
+## /products/:id
 
 Product page
 
