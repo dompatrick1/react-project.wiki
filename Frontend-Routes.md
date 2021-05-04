@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/72318026/117068847-c660d100-acf9-11eb-9a63-40f511821dd3.png)# User-Facing Routes
+# User-Facing Routes
 
 ## /login
 
